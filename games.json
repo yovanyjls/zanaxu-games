@@ -60,6 +60,11 @@
       "package": "com.zanaxu.talunko",
       "name": "Talunko",
       "icon": "icons/com.zanaxu.talunko.png"
+    },
+    {
+      "package": "com.zanaxu.toklino",
+      "name": "Toklino",
+      "icon": "icons/com.zanaxu.toklino.png"
     }
   ]
 }
