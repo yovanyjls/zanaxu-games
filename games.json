@@ -2,6 +2,41 @@
   "version": 1,
   "games": [
     {
+      "package": "com.zanaxu.sudoku",
+      "name": "Sudoku",
+      "icon": "icons/com.zanaxu.sudoku.png"
+    },
+    {
+      "package": "com.zanaxu.doblino",
+      "name": "Doblino",
+      "icon": "icons/com.zanaxu.doblino.png"
+    },
+    {
+      "package": "com.zanaxu.merrytiles",
+      "name": "Merry Tiles",
+      "icon": "icons/com.zanaxu.merrytiles.png"
+    },
+    {
+      "package": "com.zanaxu.tenivo",
+      "name": "Tenivo",
+      "icon": "icons/com.zanaxu.tenivo.png"
+    },
+    {
+      "package": "com.zanaxu.mivilo",
+      "name": "Mivilo",
+      "icon": "icons/com.zanaxu.mivilo.png"
+    },
+    {
+      "package": "com.zanaxu.trazify",
+      "name": "Trazify",
+      "icon": "icons/com.zanaxu.trazify.png"
+    },
+    {
+      "package": "com.zanaxu.talavlok",
+      "name": "Talavlok",
+      "icon": "icons/com.zanaxu.talavlok.png"
+    },
+    {
       "package": "com.zanaxu.prismabop",
       "name": "Prismabop",
       "icon": "icons/com.zanaxu.prismabop.png"
