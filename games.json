@@ -105,6 +105,16 @@
       "package": "com.zanaxu.merrytiles",
       "name": "Merry Tiles",
       "icon": "icons/com.zanaxu.merrytiles.png"
+    },
+    {
+      "package": "com.zanaxu.canilu",
+      "name": "Canilu",
+      "icon": "icons/com.zanaxu.canilu.png"
+    },
+    {
+      "package": "com.zanaxu.blocks",
+      "name": "Blocks",
+      "icon": "icons/com.zanaxu.blocks.png"
     }
   ]
 }
