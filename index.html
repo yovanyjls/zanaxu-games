@@ -56,24 +56,6 @@
 
   <script>
     // Same list the games show in their "More games" screen (games.json in this repository).
-    // Game genre per package, from the Play Store listings (AppPlans *_playstore.md).
-    const GENRES = {
-      "com.zanaxu.mysticblocks": "Puzzle", "com.zanaxu.novastrike": "Arcade",
-      "com.zanaxu.quetzalgems": "Puzzle", "com.zanaxu.tilepassport": "Puzzle",
-      "com.zanaxu.axolotlpop": "Puzzle", "com.zanaxu.lumipotions": "Puzzle",
-      "com.zanaxu.toybolt": "Puzzle", "com.zanaxu.crateblossom": "Puzzle",
-      "com.zanaxu.ferryful": "Puzzle", "com.zanaxu.prismabop": "Arcade",
-      "com.zanaxu.findori": "Puzzle", "com.zanaxu.talunko": "Arcade",
-      "com.zanaxu.zumbla": "Arcade", "com.zanaxu.toklino": "Puzzle",
-      "com.zanaxu.rimunzo": "Racing", "com.zanaxu.talavlok": "Puzzle",
-      "com.zanaxu.trazify": "Puzzle", "com.zanaxu.mivilo": "Puzzle",
-      "com.zanaxu.tenivo": "Puzzle", "com.zanaxu.merrytiles": "Puzzle",
-      "com.zanaxu.doblino": "Puzzle", "com.zanaxu.sudoku": "Puzzle",
-      "com.zanaxu.lomupe": "Puzzle", "com.zanaxu.canilu": "Puzzle",
-      "com.zanaxu.mahjong": "Board", "com.zanaxu.solitaire": "Card",
-      "com.zanaxu.nonogram": "Puzzle", "com.zanaxu.blocks": "Puzzle",
-      "com.zanaxu.rodumo": "Arcade"
-    };
     fetch("games.json", { cache: "no-cache" })
       .then((response) => response.json())
       .then((feed) => {
@@ -91,7 +73,7 @@
           const name = document.createElement("span");
           name.textContent = game.name;
           const store = document.createElement("small");
-          store.textContent = GENRES[game.package] || "Game";
+          store.textContent = game.genre || "Game";
           link.append(icon, name, store);
           container.append(link);
         }

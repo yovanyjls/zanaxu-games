@@ -2,119 +2,165 @@
   "version": 1,
   "games": [
     {
-      "package": "com.zanaxu.tenivo",
-      "name": "Tenivo",
-      "icon": "icons/com.zanaxu.tenivo.png"
-    },
-    {
-      "package": "com.zanaxu.mivilo",
-      "name": "Mivilo",
-      "icon": "icons/com.zanaxu.mivilo.png"
-    },
-    {
-      "package": "com.zanaxu.trazify",
-      "name": "Trazify",
-      "icon": "icons/com.zanaxu.trazify.png"
-    },
-    {
-      "package": "com.zanaxu.talavlok",
-      "name": "Talavlok",
-      "icon": "icons/com.zanaxu.talavlok.png"
-    },
-    {
-      "package": "com.zanaxu.prismabop",
-      "name": "Prismabop",
-      "icon": "icons/com.zanaxu.prismabop.png"
-    },
-    {
-      "package": "com.zanaxu.ferryful",
-      "name": "Ferryful",
-      "icon": "icons/com.zanaxu.ferryful.png"
-    },
-    {
-      "package": "com.zanaxu.crateblossom",
-      "name": "Crateblossom",
-      "icon": "icons/com.zanaxu.crateblossom.png"
-    },
-    {
-      "package": "com.zanaxu.toybolt",
-      "name": "Toybolt",
-      "icon": "icons/com.zanaxu.toybolt.png"
-    },
-    {
-      "package": "com.zanaxu.quetzalgems",
-      "name": "Quetzal Gems",
-      "icon": "icons/com.zanaxu.quetzalgems.png"
-    },
-    {
-      "package": "com.zanaxu.novastrike",
-      "name": "Nova Strike",
-      "icon": "icons/com.zanaxu.novastrike.png"
-    },
-    {
-      "package": "com.zanaxu.mysticblocks",
-      "name": "Mystic Blocks",
-      "icon": "icons/com.zanaxu.mysticblocks.png"
-    },
-    {
-      "package": "com.zanaxu.tilepassport",
-      "name": "Tile Passport",
-      "icon": "icons/com.zanaxu.tilepassport.png"
-    },
-    {
       "package": "com.zanaxu.axolotlpop",
       "name": "Axolotl Pop",
-      "icon": "icons/com.zanaxu.axolotlpop.png"
-    },
-    {
-      "package": "com.zanaxu.lumipotions",
-      "name": "Lumi Potions",
-      "icon": "icons/com.zanaxu.lumipotions.png"
-    },
-    {
-      "package": "com.zanaxu.zumbla",
-      "name": "Zumbla",
-      "icon": "icons/com.zanaxu.zumbla.png"
-    },
-    {
-      "package": "com.zanaxu.talunko",
-      "name": "Talunko",
-      "icon": "icons/com.zanaxu.talunko.png"
-    },
-    {
-      "package": "com.zanaxu.toklino",
-      "name": "Toklino",
-      "icon": "icons/com.zanaxu.toklino.png"
-    },
-    {
-      "package": "com.zanaxu.findori",
-      "name": "Findori",
-      "icon": "icons/com.zanaxu.findori.png"
-    },
-	{
-      "package": "com.zanaxu.sudoku",
-      "name": "Sudoku",
-      "icon": "icons/com.zanaxu.sudoku.png"
-    },
-    {
-      "package": "com.zanaxu.doblino",
-      "name": "Doblino",
-      "icon": "icons/com.zanaxu.doblino.png"
-    },
-    {
-      "package": "com.zanaxu.merrytiles",
-      "name": "Merry Tiles",
-      "icon": "icons/com.zanaxu.merrytiles.png"
-    },
-    {
-      "package": "com.zanaxu.canilu",
-      "name": "Canilu",
-      "icon": "icons/com.zanaxu.canilu.png"
+      "icon": "icons/com.zanaxu.axolotlpop.png",
+      "genre": "Bubble Shooter",
+      "tags": "Juegos de burbujas, Habilidad mental, Coincidencias, Rompecabezas, Casuales"
     },
     {
       "package": "com.zanaxu.blocks",
       "name": "Blocks",
-      "icon": "icons/com.zanaxu.blocks.png"
+      "icon": "icons/com.zanaxu.blocks.png",
+      "genre": "Tap & Clear",
+      "tags": "Rompecabezas para combinar fichas, Desafíos con bloques, Rompecabezas, Lógica y habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.canilu",
+      "name": "Canilu",
+      "icon": "icons/com.zanaxu.canilu.png",
+      "genre": "Ball Sort Puzzle",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Juegos de ingenio, Coincidencias, Casuales"
+    },
+    {
+      "package": "com.zanaxu.crateblossom",
+      "name": "Crateblossom",
+      "icon": "icons/com.zanaxu.crateblossom.png",
+      "genre": "Sliding Puzzle",
+      "tags": "Rompecabezas deslizantes, Lógica y habilidad mental, Desafíos con bloques, Rompecabezas, Casuales"
+    },
+    {
+      "package": "com.zanaxu.doblino",
+      "name": "Doblino",
+      "icon": "icons/com.zanaxu.doblino.png",
+      "genre": "Number Merge Puzzle",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Juegos de ingenio, Matemáticas, Casuales"
+    },
+    {
+      "package": "com.zanaxu.ferryful",
+      "name": "Ferryful",
+      "icon": "icons/com.zanaxu.ferryful.png",
+      "genre": "Boat Jam",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Coincidencias, Juegos de ingenio, Casuales"
+    },
+    {
+      "package": "com.zanaxu.findori",
+      "name": "Findori",
+      "icon": "icons/com.zanaxu.findori.png",
+      "genre": "Goods Sort",
+      "tags": "Juegos de unir 3 elementos, Coincidencias, Rompecabezas, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.lumipotions",
+      "name": "Lumi Potions",
+      "icon": "icons/com.zanaxu.lumipotions.png",
+      "genre": "Water Sort",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Coincidencias, Juegos de ingenio, Casuales"
+    },
+    {
+      "package": "com.zanaxu.merrytiles",
+      "name": "Merry Tiles",
+      "icon": "icons/com.zanaxu.merrytiles.png",
+      "genre": "Christmas Match",
+      "tags": "Rompecabezas para combinar fichas, Juegos de unir 3 elementos, Rompecabezas, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.mivilo",
+      "name": "Mivilo",
+      "icon": "icons/com.zanaxu.mivilo.png",
+      "genre": "Connect Paths",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Juegos de ingenio, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.mysticblocks",
+      "name": "Mystic Blocks",
+      "icon": "icons/com.zanaxu.mysticblocks.png",
+      "genre": "Block Puzzle",
+      "tags": "Desafíos con bloques, Rompecabezas, Arcade"
+    },
+    {
+      "package": "com.zanaxu.novastrike",
+      "name": "Nova Strike",
+      "icon": "icons/com.zanaxu.novastrike.png",
+      "genre": "Space Shooter",
+      "tags": "Shoot ’em up, Disparos, Arcade, Acción, Casuales"
+    },
+    {
+      "package": "com.zanaxu.prismabop",
+      "name": "Prismabop",
+      "icon": "icons/com.zanaxu.prismabop.png",
+      "genre": "Brick Breaker",
+      "tags": "Destrucción de ladrillos, Arcade, Enigmas físicos, Rompecabezas, Casuales"
+    },
+    {
+      "package": "com.zanaxu.quetzalgems",
+      "name": "Quetzal Gems",
+      "icon": "icons/com.zanaxu.quetzalgems.png",
+      "genre": "Match 3 Puzzle",
+      "tags": "Juegos de unir 3 elementos, Híbridos de unir 3 elementos, Rompecabezas, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.sudoku",
+      "name": "Sudoku",
+      "icon": "icons/com.zanaxu.sudoku.png",
+      "genre": "Classic Number Puzzle",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Juegos de ingenio, Matemáticas, Casuales"
+    },
+    {
+      "package": "com.zanaxu.talavlok",
+      "name": "Talavlok",
+      "icon": "icons/com.zanaxu.talavlok.png",
+      "genre": "Block Puzzle",
+      "tags": "Desafíos con bloques, Rompecabezas, Lógica y habilidad mental, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.talunko",
+      "name": "Talunko",
+      "icon": "icons/com.zanaxu.talunko.png",
+      "genre": "Dino Runner",
+      "tags": "Runner, Arcade, Juegos de plataformas, Acción, Casuales"
+    },
+    {
+      "package": "com.zanaxu.tenivo",
+      "name": "Tenivo",
+      "icon": "icons/com.zanaxu.tenivo.png",
+      "genre": "Number Match Puzzle",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Juegos de ingenio, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.tilepassport",
+      "name": "Tile Passport",
+      "icon": "icons/com.zanaxu.tilepassport.png",
+      "genre": "Triple Match",
+      "tags": "Rompecabezas para combinar fichas, Juegos de unir 3 elementos, Rompecabezas, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.toklino",
+      "name": "Toklino",
+      "icon": "icons/com.zanaxu.toklino.png",
+      "genre": "Number Slide Puzzle",
+      "tags": "Rompecabezas deslizantes, Rompecabezas, Lógica y habilidad mental, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.toybolt",
+      "name": "Toybolt",
+      "icon": "icons/com.zanaxu.toybolt.png",
+      "genre": "Screw Puzzle",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Coincidencias, Juegos de ingenio, Casuales"
+    },
+    {
+      "package": "com.zanaxu.trazify",
+      "name": "Trazify",
+      "icon": "icons/com.zanaxu.trazify.png",
+      "genre": "One Line Puzzle",
+      "tags": "Rompecabezas, Lógica y habilidad mental, Juegos de ingenio, Habilidad mental, Casuales"
+    },
+    {
+      "package": "com.zanaxu.zumbla",
+      "name": "Zumbla",
+      "icon": "icons/com.zanaxu.zumbla.png",
+      "genre": "Marble Shooter",
+      "tags": "Juegos de burbujas, Arcade, Juegos de unir 3 elementos, Rompecabezas, Casuales"
     }
   ]
 }
